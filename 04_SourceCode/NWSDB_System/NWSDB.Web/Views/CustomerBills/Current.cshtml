@@ -1,0 +1,71 @@
+﻿@model NWSDB.Models.DTOs.BillResponse
+
+@{
+    ViewData["Title"] = "Current Bill";
+}
+
+<div class="container mt-4">
+
+    <h2>Current Water Bill</h2>
+
+    <p class="text-muted">
+        View your latest NWSDB water bill.
+    </p>
+
+    <hr />
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-warning">
+            @ViewBag.Error
+        </div>
+    }
+    else if (Model != null)
+    {
+        <div class="card shadow-sm">
+
+            <div class="card-body">
+
+                <div class="row">
+
+                    <div class="col-md-6">
+
+                        <p>
+                            <strong>Bill ID:</strong>
+                            @Model.BillId
+                        </p>
+
+                        <p>
+                            <strong>Billing Period:</strong>
+                            @Model.BillingPeriod
+                        </p>
+
+                        <p>
+                            <strong>Due Date:</strong>
+                            @Model.DueDate.ToString("dd/MM/yyyy")
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <p>
+                            <strong>Amount:</strong>
+                            Rs. @Model.Amount.ToString("N2")
+                        </p>
+
+                        <p>
+                            <strong>Status:</strong>
+                            @Model.Status
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    }
+
+</div>

@@ -1,0 +1,102 @@
+﻿@model IEnumerable<NWSDB.Models.DTOs.CustomerResponse>
+
+@{
+    ViewData["Title"] = "Customers";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between
+                align-items-center mb-4">
+
+        <div>
+            <h2>Customer Management</h2>
+            <p class="text-muted">
+                View registered NWSDB customers.
+            </p>
+        </div>
+
+    </div>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+            @ViewBag.Error
+        </div>
+    }
+
+    <div class="card shadow-sm">
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover">
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Account Number</th>
+                            <th>Name</th>
+                            <th>Address</th>
+                            <th>Phone</th>
+                            <th>Email</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var customer in Model)
+                            {
+                                <tr>
+                                    <td>
+                                        @customer.CustomerId
+                                    </td>
+
+                                    <td>
+                                        @customer.AccountNumber
+                                    </td>
+
+                                    <td>
+                                        @customer.FullName
+                                    </td>
+
+                                    <td>
+                                        @customer.Address
+                                    </td>
+
+                                    <td>
+                                        @customer.Phone
+                                    </td>
+
+                                    <td>
+                                        @customer.Email
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="6"
+                                    class="text-center">
+
+                                    No customers found.
+
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

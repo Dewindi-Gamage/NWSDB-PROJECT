@@ -1,0 +1,122 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="home-hero">
+
+    <div class="home-hero-content">
+
+        <h1>
+            NWSDB Water Billing System
+        </h1>
+
+        <p>
+            Manage water bills, payments,
+            water usage and customer account details
+            through one secure system.
+        </p>
+
+        <div class="home-actions">
+
+            <a asp-controller="Account"
+               asp-action="Login"
+               class="btn btn-primary btn-lg">
+
+                Login
+            </a>
+
+            <a asp-controller="Account"
+               asp-action="Register"
+               class="btn btn-outline-primary btn-lg">
+
+                Register
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="row g-4 mt-4">
+
+    <!-- WATER BILLS -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Water Bills
+                </h4>
+
+                <p class="card-text">
+                    View current and previous
+                    water bills and payment status.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PAYMENTS -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Online Payments
+                </h4>
+
+                <p class="card-text">
+                    Make payments and view
+                    previous payment records.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- WATER USAGE -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h4 class="card-title">
+                    Water Usage
+                </h4>
+
+                <p class="card-text">
+                    View current and historical
+                    water consumption records.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="text-center mt-5">
+
+    <p class="text-muted">
+        National Water Supply &amp; Drainage Board
+        Water Billing Management System
+    </p>
+
+</div>

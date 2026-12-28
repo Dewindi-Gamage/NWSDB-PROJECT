@@ -1,0 +1,128 @@
+﻿@model IEnumerable<NWSDB.Models.DTOs.BillResponse>
+
+@{
+    ViewData["Title"] = "Bills";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between
+                align-items-center mb-4">
+
+        <div>
+            <h2>Bill Management</h2>
+            <p class="text-muted">
+                View customer bill records.
+            </p>
+        </div>
+
+        <a asp-controller="Bills"
+           asp-action="Create"
+           class="btn btn-success">
+            Create Bill
+        </a>
+
+    </div>
+
+    <form method="get"
+          asp-action="Index"
+          class="row mb-4">
+
+        <div class="col-md-4">
+
+            <label class="form-label">
+                Customer ID
+            </label>
+
+            <input type="number"
+                   name="customerId"
+                   value="@ViewBag.CustomerId"
+                   class="form-control" />
+
+        </div>
+
+        <div class="col-md-2 d-flex align-items-end">
+
+            <button type="submit"
+                    class="btn btn-primary">
+                Load Bills
+            </button>
+
+        </div>
+
+    </form>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+            @ViewBag.Error
+        </div>
+    }
+
+    <div class="card shadow-sm">
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover">
+
+                    <thead>
+                        <tr>
+                            <th>Bill ID</th>
+                            <th>Customer ID</th>
+                            <th>Period</th>
+                            <th>Amount</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var bill in Model)
+                            {
+                                <tr>
+                                    <td>@bill.BillId</td>
+                                    <td>@bill.CustomerId</td>
+                                    <td>@bill.BillingPeriod</td>
+
+                                    <td>
+                                        Rs.
+                                        @bill.Amount.ToString("N2")
+                                    </td>
+
+                                    <td>
+                                        @bill.DueDate
+                                            .ToString("dd/MM/yyyy")
+                                    </td>
+
+                                    <td>
+                                        @bill.Status
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="6"
+                                    class="text-center">
+                                    No bills found.
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

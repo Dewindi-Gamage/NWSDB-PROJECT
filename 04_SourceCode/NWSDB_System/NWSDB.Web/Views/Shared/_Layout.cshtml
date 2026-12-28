@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - NWSDB</title>
+
+    <link rel="stylesheet"
+          href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet"
+          href="~/css/site.css"
+          asp-append-version="true" />
+
+    <link rel="stylesheet"
+          href="~/NWSDB.Web.styles.css"
+          asp-append-version="true" />
+</head>
+
+<body>
+
+    <!-- ========================================================= -->
+    <!-- HEADER / NAVIGATION -->
+    <!-- ========================================================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+
+            <div class="container">
+
+                <a class="navbar-brand"
+                   asp-controller="Home"
+                   asp-action="Index">
+                    NWSDB
+                </a>
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse"
+                     id="mainNavbar">
+
+                    <!-- LEFT SIDE -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Home
+                            </a>
+                        </li>
+
+                        @if (Context.Session.GetString("Role") == "Administrator")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                   asp-controller="AdminDashboard"
+                                   asp-action="Index">
+                                    Admin Dashboard
+                                </a>
+                            </li>
+                        }
+
+                        @if (Context.Session.GetString("Role") == "Customer")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                   asp-controller="CustomerDashboard"
+                                   asp-action="Index">
+                                    Customer Dashboard
+                                </a>
+                            </li>
+                        }
+
+                    </ul>
+
+                    <!-- RIGHT SIDE -->
+                    <ul class="navbar-nav ms-auto">
+
+                        @if (Context.Session.GetString("JWTToken") != null)
+                        {
+                            <li class="nav-item">
+                                <span class="nav-link">
+                                    Hello,
+                                    <strong>
+                                        @Context.Session.GetString("Username")
+                                    </strong>
+                                </span>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                   asp-controller="Account"
+                                   asp-action="Logout">
+                                    Logout
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                   asp-controller="Account"
+                                   asp-action="Login">
+                                    Login
+                                </a>
+                            </li>
+                        }
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- ========================================================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ========================================================= -->
+    <main role="main"
+          class="container py-4">
+
+        @RenderBody()
+
+    </main>
+
+
+    <!-- ========================================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================================= -->
+    <footer class="footer">
+
+        <div class="container text-center">
+
+            <div class="mb-2">
+                <strong>
+                    National Water Supply &amp; Drainage Board
+                </strong>
+            </div>
+
+            <div class="mb-1">
+                Email:
+                <a href="mailto:info@nwsdb.lk">
+                    info@nwsdb.lk
+                </a>
+            </div>
+
+            <div class="mb-2">
+                Phone:
+                <a href="tel:+94112699090">
+                    +94 11 269 9090
+                </a>
+            </div>
+
+            <div>
+                <small>
+                    NWSDB Water Billing System © 2026
+                </small>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========================================================= -->
+    <!-- SCRIPTS -->
+    <!-- ========================================================= -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="~/js/site.js"
+            asp-append-version="true">
+    </script>
+
+    @await RenderSectionAsync(
+        "Scripts",
+        required: false
+    )
+
+</body>
+</html>

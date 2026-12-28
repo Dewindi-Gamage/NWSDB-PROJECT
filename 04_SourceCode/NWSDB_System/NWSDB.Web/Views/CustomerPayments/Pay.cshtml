@@ -1,0 +1,83 @@
+﻿@model NWSDB.Models.DTOs.CreatePaymentRequest
+
+@{
+    ViewData["Title"] = "Make Payment";
+}
+
+<div class="container mt-4">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h2>Make Payment</h2>
+
+                    <p class="text-muted">
+                        Pay your current NWSDB water bill.
+                    </p>
+
+                    <hr />
+
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-warning">
+                            @ViewBag.Error
+                        </div>
+                    }
+
+                    @if (Model != null)
+                    {
+                        <p>
+                            <strong>Billing Period:</strong>
+                            @ViewBag.BillingPeriod
+                        </p>
+
+                        <p>
+                            <strong>Due Date:</strong>
+                            @ViewBag.DueDate?.ToString("dd/MM/yyyy")
+                        </p>
+
+                        <p>
+                            <strong>Amount:</strong>
+                            Rs. @Model.Amount.ToString("N2")
+                        </p>
+
+                        <form asp-action="Pay"
+                              method="post">
+
+                            <input asp-for="CustomerId"
+                                   type="hidden" />
+
+                            <input asp-for="BillId"
+                                   type="hidden" />
+
+                            <input asp-for="Amount"
+                                   type="hidden" />
+
+                            <button type="submit"
+                                    class="btn btn-success">
+                                Confirm Payment
+                            </button>
+
+                            <a asp-controller="CustomerDashboard"
+                               asp-action="Index"
+                               class="btn btn-secondary">
+                                Cancel
+                            </a>
+
+                        </form>
+                    }
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

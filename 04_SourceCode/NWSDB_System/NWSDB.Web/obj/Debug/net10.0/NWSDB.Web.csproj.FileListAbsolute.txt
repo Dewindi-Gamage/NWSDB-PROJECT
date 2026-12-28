@@ -1,0 +1,204 @@
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.staticwebassets.runtime.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.staticwebassets.endpoints.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.exe
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.deps.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.runtimeconfig.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Models.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Models.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.csproj.AssemblyReference.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.AssemblyInfoInputs.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.AssemblyInfo.cs
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.csproj.CoreCompileInputs.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.RazorAssemblyInfo.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.RazorAssemblyInfo.cs
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\scopedcss\bundle\NWSDB.Web.styles.css
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\scopedcss\projectbundle\NWSDB.Web.bundle.scp.css
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\8b98c2xdq1-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ipl4f30xwm-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\p20ib2lvio-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\j34trb7qld-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ebrifwh2zr-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ijzik42052-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\z6t7x19l55-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\djtvrvut0k-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\6l5pztbrda-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\yc85eazk76-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\hqzcjv6xsq-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\enzzncsb6b-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\bia28dz4y7-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\929rdmxxvl-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\95kreef1fi-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\4ohb0w5d48-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\x7467j3reo-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\a61qnb1i32-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\1p0dgkwnk1-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\3j5543jjdk-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\kbznws74up-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\3xslix645w-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\qstoiszos3-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\st03vnkq6c-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\syq9nv974x-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\s8ek8214b7-{0}-06098lyss8-06098lyss8.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\78umrt8cbt-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\8nghnbq1n7-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\88e2sc9q6y-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\iz77h0uurf-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\71exyh8ftz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\9s3xgdy2vb-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\slmm2hxewh-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\b5yp9miuhy-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\4si6jhfs1m-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\uiqp1i1vcz-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\mm0drv5qbe-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\2j9sehbrzv-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ju12ngvwsk-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\iw80i485mg-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\hmhe79abyv-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\mmoivfxnnx-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\inruwqmvad-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\bpeidgxxri-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\qiznnxiob5-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\99oijlhijv-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\p2x1zk73wt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\pwz8zevb12-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\x312nc5v21-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\vg14cx9xua-{0}-356vix0kms-356vix0kms.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\7b8sl3exvt-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\gocpjq8gdz-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\pia0ae3glt-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\jibpv107x6-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\xff9dmmolb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\972v0tp6k1-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\3h3b5eqymk-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\piuu1qygfb-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\0f5s4w6nwf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ei586r8hix-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\1ujcnt7i34-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\kpgbyn0p6h-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\r9zcn69dv6-{0}-nks3d512cr-nks3d512cr.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\egh3oi8y6k-{0}-nks3d512cr-nks3d512cr.gz
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.csproj.Up2Date
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\refint\NWSDB.Web.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.genruntimeconfig.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\ref\NWSDB.Web.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\appsettings.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.staticwebassets.endpoints.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.staticwebassets.runtime.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.exe
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.deps.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.runtimeconfig.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Web.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Models.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\bin\Debug\net10.0\NWSDB.Models.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.csproj.AssemblyReference.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.AssemblyInfoInputs.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.AssemblyInfo.cs
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.csproj.CoreCompileInputs.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.RazorAssemblyInfo.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.RazorAssemblyInfo.cs
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\scopedcss\bundle\NWSDB.Web.styles.css
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\scopedcss\projectbundle\NWSDB.Web.bundle.scp.css
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ipl4f30xwm-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\p20ib2lvio-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\j34trb7qld-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ebrifwh2zr-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ijzik42052-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\z6t7x19l55-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\djtvrvut0k-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\6l5pztbrda-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\yc85eazk76-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\hqzcjv6xsq-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\enzzncsb6b-{0}-ub07r2b239-ub07r2b239.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\bia28dz4y7-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\929rdmxxvl-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\95kreef1fi-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\4ohb0w5d48-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\x7467j3reo-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\a61qnb1i32-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\1p0dgkwnk1-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\3j5543jjdk-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\kbznws74up-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\3xslix645w-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\qstoiszos3-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\st03vnkq6c-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\syq9nv974x-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\s8ek8214b7-{0}-06098lyss8-06098lyss8.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\78umrt8cbt-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\8nghnbq1n7-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\88e2sc9q6y-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\iz77h0uurf-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\71exyh8ftz-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\9s3xgdy2vb-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\slmm2hxewh-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\b5yp9miuhy-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\4si6jhfs1m-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\uiqp1i1vcz-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\mm0drv5qbe-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\2j9sehbrzv-{0}-493y06b0oq-493y06b0oq.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ju12ngvwsk-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\iw80i485mg-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\hmhe79abyv-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\mmoivfxnnx-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\inruwqmvad-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\bpeidgxxri-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\qiznnxiob5-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\99oijlhijv-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\p2x1zk73wt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\pwz8zevb12-{0}-47otxtyo56-47otxtyo56.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\x312nc5v21-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\vg14cx9xua-{0}-356vix0kms-356vix0kms.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\7b8sl3exvt-{0}-83jwlth58m-83jwlth58m.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\gocpjq8gdz-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\pia0ae3glt-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\jibpv107x6-{0}-ag7o75518u-ag7o75518u.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\xff9dmmolb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\972v0tp6k1-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\3h3b5eqymk-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\piuu1qygfb-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\0f5s4w6nwf-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\ei586r8hix-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\1ujcnt7i34-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\kpgbyn0p6h-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\r9zcn69dv6-{0}-nks3d512cr-nks3d512cr.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\egh3oi8y6k-{0}-nks3d512cr-nks3d512cr.gz
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.csproj.Up2Date
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\refint\NWSDB.Web.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\NWSDB.Web.genruntimeconfig.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\ref\NWSDB.Web.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Web\obj\Debug\net10.0\compressed\8b98c2xdq1-{0}-xarl9yysry-xarl9yysry.gz

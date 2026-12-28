@@ -1,0 +1,194 @@
+﻿@{
+    ViewData["Title"] = "Administrator Dashboard";
+}
+
+<div class="dashboard-header">
+
+    <h2>Administrator Dashboard</h2>
+
+    <p>
+        Welcome,
+        <strong>@ViewBag.Username</strong>
+    </p>
+
+    <p class="text-muted mb-0">
+        Manage customers, bills, payments,
+        water usage and system reports.
+    </p>
+
+</div>
+
+
+<div class="row g-4">
+
+    <!-- Customers -->
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Customers
+                </h5>
+
+                <p class="card-text">
+                    View and manage registered customer accounts.
+                </p>
+
+                <a asp-controller="Customers"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    Manage Customers
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bills -->
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Bills
+                </h5>
+
+                <p class="card-text">
+                    View and create customer water bills.
+                </p>
+
+                <a asp-controller="Bills"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    Manage Bills
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Payments -->
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Payments
+                </h5>
+
+                <p class="card-text">
+                    View customer payment records
+                    and transaction history.
+                </p>
+
+                <a asp-controller="Payments"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    View Payments
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Water Usage -->
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Water Usage
+                </h5>
+
+                <p class="card-text">
+                    View and manage customer water usage records.
+                </p>
+
+                <a asp-controller="Usage"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    Manage Usage
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Reports -->
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Reports
+                </h5>
+
+                <p class="card-text">
+                    View operational information
+                    and system reports.
+                </p>
+
+                <a asp-controller="Reports"
+                   asp-action="Index"
+                   class="btn btn-secondary">
+                    View Reports
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Logout -->
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Logout
+                </h5>
+
+                <p class="card-text">
+                    Securely sign out from
+                    the administration portal.
+                </p>
+
+                <a asp-controller="Account"
+                   asp-action="Logout"
+                   class="btn btn-danger">
+                    Logout
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

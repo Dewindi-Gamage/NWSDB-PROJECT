@@ -1,0 +1,126 @@
+﻿@{
+    ViewData["Title"] = "System Reports";
+}
+
+<div class="dashboard-header">
+
+    <h2>System Reports</h2>
+
+    <p class="text-muted mb-0">
+        Access summary information from the
+        NWSDB Water Billing System.
+    </p>
+
+</div>
+
+
+<div class="row g-4">
+
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Customers
+                </h5>
+
+                <p>
+                    View registered customer information.
+                </p>
+
+                <a asp-controller="Customers"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    View Customers
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Bills
+                </h5>
+
+                <p>
+                    View billing records and payment status.
+                </p>
+
+                <a asp-controller="Bills"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    View Bills
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Payments
+                </h5>
+
+                <p>
+                    View payment and transaction records.
+                </p>
+
+                <a asp-controller="Payments"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    View Payments
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-3">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Water Usage
+                </h5>
+
+                <p>
+                    View customer water usage information.
+                </p>
+
+                <a asp-controller="Usage"
+                   asp-action="Index"
+                   class="btn btn-primary">
+                    View Usage
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,346 @@
+/* =========================================================
+   NWSDB WEB - MAIN SITE STYLE
+   ========================================================= */
+
+html {
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f4f8fc;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================================
+   HEADER / NAVBAR
+   ========================================================= */
+
+.navbar {
+    background: linear-gradient(90deg, #063970, #0b5fa5) !important;
+    border: none !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    color: #eaf4ff !important;
+    font-weight: 500;
+    margin-left: 8px;
+    margin-right: 8px;
+    transition: 0.2s;
+}
+
+    .navbar .nav-link:hover {
+        color: white !important;
+        background-color: rgba(255, 255, 255, 0.12);
+        border-radius: 6px;
+    }
+
+.navbar-text {
+    color: white !important;
+}
+
+
+/* =========================================================
+   MAIN PAGE AREA
+   ========================================================= */
+
+main {
+    min-height: calc(100vh - 145px);
+}
+
+.container {
+    max-width: 1250px;
+}
+
+
+/* =========================================================
+   PAGE HEADINGS
+   ========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: #123b63;
+    font-weight: 700;
+}
+
+.page-title {
+    margin-bottom: 8px;
+    color: #123b63;
+}
+
+.page-subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    }
+
+.card-title {
+    color: #123b63;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.btn {
+    border-radius: 7px;
+    font-weight: 600;
+    padding: 9px 18px;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #0b67c2;
+    border-color: #0b67c2;
+}
+
+    .btn-primary:hover {
+        background-color: #084f96;
+        border-color: #084f96;
+    }
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+    .btn-success:hover {
+        background-color: #146c43;
+    }
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+    .btn-danger:hover {
+        background-color: #b02a37;
+    }
+
+.btn-warning {
+    background-color: #f4b400;
+    color: #212529;
+}
+
+.btn-secondary {
+    background-color: #64748b;
+}
+
+
+/* =========================================================
+   FORMS
+   ========================================================= */
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    background-color: white;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #0b67c2;
+        box-shadow: 0 0 0 0.18rem rgba(11, 103, 194, 0.15);
+    }
+
+.form-label {
+    color: #334155;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   LOGIN / REGISTER
+   ========================================================= */
+
+.auth-wrapper {
+    min-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 14px;
+    padding: 36px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10);
+    border-top: 5px solid #0b67c2;
+}
+
+    .auth-card h1,
+    .auth-card h2 {
+        text-align: center;
+    }
+
+    .auth-card .btn {
+        width: 100%;
+    }
+
+
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+
+.dashboard-header {
+    background: linear-gradient(135deg, #ffffff, #edf6ff);
+    border-left: 5px solid #0b67c2;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.dashboard-card {
+    height: 100%;
+    padding: 22px;
+}
+
+    .dashboard-card p {
+        color: #64748b;
+        min-height: 48px;
+    }
+
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+    .table thead {
+        background-color: #123b63;
+        color: white;
+    }
+
+        .table thead th {
+            color: white;
+            border: none;
+        }
+
+    .table tbody tr:hover {
+        background-color: #eef6ff;
+    }
+
+
+/* =========================================================
+   ALERTS
+   ========================================================= */
+
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+    background-color: #082f52;
+    color: #dbeafe;
+    border: none !important;
+    padding: 18px 0;
+    margin-top: 40px;
+    position: relative !important;
+    bottom: auto !important;
+    width: 100%;
+}
+
+    .footer a {
+        color: white;
+    }
+
+        .footer a:hover {
+            color: #90cdf4;
+        }
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+a {
+    color: #0b67c2;
+}
+
+    a:hover {
+        color: #084f96;
+    }
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 24px;
+    }
+
+    .dashboard-header {
+        padding: 18px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+}

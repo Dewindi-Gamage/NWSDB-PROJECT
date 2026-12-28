@@ -1,0 +1,119 @@
+﻿@model NWSDB.Models.DTOs.RegisterRequest
+
+@{
+    ViewData["Title"] = "Register";
+}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h2 class="mb-3">
+                        Customer Registration
+                    </h2>
+
+                    <p class="text-muted">
+                        Create your NWSDB customer account.
+                    </p>
+
+                    <hr />
+
+                    <form asp-action="Register"
+                          method="post">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger mb-3">
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Username"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="Username"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Password"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="Password"
+                                   type="password"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="FullName"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="FullName"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="AccountNumber"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="AccountNumber"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Address"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="Address"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Phone"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="Phone"
+                                   class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Email"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="Email"
+                                   type="email"
+                                   class="form-control" />
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-success">
+                            Register
+                        </button>
+
+                        <a asp-action="Login"
+                           class="btn btn-secondary">
+                            Back to Login
+                        </a>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,34 @@
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Services.deps.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Services.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Services.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Data.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Models.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Data.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Models.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.csproj.AssemblyReference.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.AssemblyInfoInputs.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.AssemblyInfo.cs
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.csproj.CoreCompileInputs.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Se.27FB931E.Up2Date
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\refint\NWSDB.Services.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\ref\NWSDB.Services.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Services.deps.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Services.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Services.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Data.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Models.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Data.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\bin\Debug\net10.0\NWSDB.Models.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.csproj.AssemblyReference.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.AssemblyInfoInputs.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.AssemblyInfo.cs
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.csproj.CoreCompileInputs.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Se.27FB931E.Up2Date
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\refint\NWSDB.Services.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\NWSDB.Services.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Services\obj\Debug\net10.0\ref\NWSDB.Services.dll

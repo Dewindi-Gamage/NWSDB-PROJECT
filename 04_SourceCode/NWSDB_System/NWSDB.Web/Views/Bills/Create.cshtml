@@ -1,0 +1,115 @@
+﻿@model NWSDB.Models.DTOs.CreateBillRequest
+
+@{
+    ViewData["Title"] = "Create Bill";
+}
+
+<div class="container mt-4">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-7">
+
+            <div class="card shadow-sm">
+
+                <div class="card-body p-4">
+
+                    <h2 class="mb-4">
+                        Create Customer Bill
+                    </h2>
+
+                    <form asp-action="Create"
+                          method="post">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger">
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="CustomerId"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="CustomerId"
+                                   class="form-control" />
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="BillingPeriod"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="BillingPeriod"
+                                   class="form-control"
+                                   placeholder="October 2026" />
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="Amount"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="Amount"
+                                   class="form-control" />
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="DueDate"
+                                   class="form-label">
+                            </label>
+
+                            <input asp-for="DueDate"
+                                   type="date"
+                                   class="form-control" />
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="Status"
+                                   class="form-label">
+                            </label>
+
+                            <select asp-for="Status"
+                                    class="form-select">
+
+                                <option value="Unpaid">
+                                    Unpaid
+                                </option>
+
+                                <option value="Paid">
+                                    Paid
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-success">
+                            Create Bill
+                        </button>
+
+                        <a asp-action="Index"
+                           class="btn btn-secondary">
+                            Cancel
+                        </a>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

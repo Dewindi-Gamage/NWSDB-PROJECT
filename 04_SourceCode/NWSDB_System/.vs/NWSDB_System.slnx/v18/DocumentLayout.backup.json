@@ -1,0 +1,1604 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\controllers\\billscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\billresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\billresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\paymentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\paymentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customerdashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customerdashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\customerdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\customerdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\admindashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\admindashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\admindashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\adminpaymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\adminpaymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\adminpaymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\adminpaymentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\nwsdb.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\nwsdb.desktop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\adminusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\adminusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\controllers\\usagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\controllers\\usagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\adminusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\adminusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\adminbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\adminbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\adminbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\adminbillsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\admincustomersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\admincustomersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\admincustomersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\admincustomersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\customerdashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\makepaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\makepaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\makepaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\makepaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\profileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\profileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\profileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\profileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\profileform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\profileform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\waterusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\waterusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\waterusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\waterusageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\paymenthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\paymenthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\paymenthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\paymenthistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\billhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\billhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\billhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\billhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\nwsdb.desktop\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\nwsdb.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\nwsdb.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\customerdashboardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\customerdashboardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\customerdashboardform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\customerdashboardform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\nwsdb.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\nwsdb.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C598C3AD-6F87-4C03-A7B2-E6E877D254FC}|NWSDB.Desktop\\NWSDB.Desktop.csproj|solutionrelative:nwsdb.desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customerprofile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customerprofile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\customerprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\customerprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customerusage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customerusage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\customerusagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\customerusagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customerpayments\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customerpayments\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customerpayments\\pay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customerpayments\\pay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\customerpaymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\customerpaymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\views\\customerbills\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\views\\customerbills\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\customerbillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\customerbillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/NWSDB_System/True/SqlTable/dbo.Roles.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071328_ConfigureDatabaseModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070802_AddDefaultRoles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070148_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\customerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\customerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\controllers\\admindashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\viewmodels\\loginresponseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\viewmodels\\loginresponseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE4DA0A-564A-7DD5-EE72-E812743B5573}|NWSDB.Web\\NWSDB.Web.csproj|solutionrelative:nwsdb.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\createusagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\createusagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\updateusagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\updateusagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\usageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\usageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\updatebillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\updatebillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\createbillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\createbillrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\createpaymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\createpaymentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.data\\seed\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|solutionrelative:nwsdb.data\\seed\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{208D0342-5947-547E-0BE9-8373D55809BF}|NWSDB.API\\NWSDB.API.csproj|solutionrelative:nwsdb.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.data\\migrations\\20260919071810_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|solutionrelative:nwsdb.data\\migrations\\20260919071810_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.data\\context\\nwsdbdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|solutionrelative:nwsdb.data\\context\\nwsdbdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\entities\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\entities\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.models\\entities\\waterusage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEDF94EE-D7C2-7BCD-18DD-CAE256F28027}|NWSDB.Models\\NWSDB.Models.csproj|solutionrelative:nwsdb.models\\entities\\waterusage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.data\\context\\nwsdbdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|solutionrelative:nwsdb.data\\context\\nwsdbdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{971F7789-5B32-3FD4-8211-7FAAA0B7313A}|NWSDB.Services\\NWSDB.Services.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.services\\nwsdb.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{971F7789-5B32-3FD4-8211-7FAAA0B7313A}|NWSDB.Services\\NWSDB.Services.csproj|solutionrelative:nwsdb.services\\nwsdb.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|c:\\nwsdb_system\\04_sourcecode\\nwsdb_system\\nwsdb.data\\nwsdb.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8E3972EB-3AF6-CF7E-0E97-6B6094D3F86E}|NWSDB.Data\\NWSDB.Data.csproj|solutionrelative:nwsdb.data\\nwsdb.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\Services\\ApiService.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\Services\\ApiService.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\Services\\ApiService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAJ8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T07:56:11.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "NWSDB.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAMYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:45:10.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BillsController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\BillsController.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\Controllers\\BillsController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\BillsController.cs",
+              "RelativeToolTip": "NWSDB.API\\Controllers\\BillsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:37:03.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BillResponse.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\BillResponse.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\BillResponse.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\BillResponse.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\BillResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:59:33.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentResponse.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\PaymentResponse.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\PaymentResponse.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\PaymentResponse.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\PaymentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:52:10.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Program.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\Program.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Program.cs",
+              "RelativeToolTip": "NWSDB.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:11:53.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:50:53.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerDashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\CustomerDashboard\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerDashboard\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\CustomerDashboard\\Index.cshtml",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAswOIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T05:31:30.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerDashboardController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerDashboardController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\CustomerDashboardController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerDashboardController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\CustomerDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:59:43.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-22T07:35:29.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\AdminDashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\AdminDashboard\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\AdminDashboard\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\AdminDashboard\\Index.cshtml",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAswMEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-19T09:58:21.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-19T10:08:43.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Reports\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\Reports\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Reports\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\Reports\\Index.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAkwH0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-22T07:39:35.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "NWSDB.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "NWSDB.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAADsBAAAAAAAAAAAiwFoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-09-21T19:22:21.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminDashboardForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminDashboardForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminDashboardForm.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAADwv0wAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T16:49:57.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswHkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T19:32:55.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "NWSDB.API\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAAwLUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:45:49.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminPaymentsForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminPaymentsForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminPaymentsForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminPaymentsForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminPaymentsForm.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwv0IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T18:41:42.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NWSDB.Desktop.csproj",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\NWSDB.Desktop.csproj",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\NWSDB.Desktop.csproj",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\NWSDB.Desktop.csproj",
+              "RelativeToolTip": "NWSDB.Desktop\\NWSDB.Desktop.csproj",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-21T15:49:01.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UsageController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\UsageController.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\Controllers\\UsageController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\UsageController.cs",
+              "RelativeToolTip": "NWSDB.API\\Controllers\\UsageController.cs",
+              "ViewState": "AgIAALwBAAAAAAAAAADwv9kBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:42:38.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminUsageForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminUsageForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminUsageForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminUsageForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminUsageForm.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwv1UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T18:11:32.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminBillsForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminBillsForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminBillsForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminBillsForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminBillsForm.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwv1UAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T17:36:01.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminCustomersForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminCustomersForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminCustomersForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminCustomersForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminCustomersForm.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T17:04:37.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\LoginForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\LoginForm.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAIwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T08:07:07.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CustomerDashboardForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\CustomerDashboardForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\CustomerDashboardForm.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAwwKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T08:46:32.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MakePaymentForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\MakePaymentForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\MakePaymentForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\MakePaymentForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\MakePaymentForm.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAADwv6IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T15:58:40.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProfileForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\ProfileForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\ProfileForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\ProfileForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\ProfileForm.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAEUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T14:06:34.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WaterUsageForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\WaterUsageForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\WaterUsageForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\WaterUsageForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\WaterUsageForm.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T13:46:18.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PaymentHistoryForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\PaymentHistoryForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\PaymentHistoryForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\PaymentHistoryForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\PaymentHistoryForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T13:15:54.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProfileForm.Designer.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\ProfileForm.Designer.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\ProfileForm.Designer.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\ProfileForm.Designer.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\ProfileForm.Designer.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAIwAUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T14:31:30.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BillHistoryForm.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\BillHistoryForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\BillHistoryForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\BillHistoryForm.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\BillHistoryForm.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAzwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T10:45:21.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.Designer.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T08:01:39.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CustomerDashboardForm.Designer.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.Designer.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\CustomerDashboardForm.Designer.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.Designer.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\CustomerDashboardForm.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T09:39:42.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "NWSDB.Models.csproj",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\NWSDB.Models.csproj",
+              "RelativeDocumentMoniker": "NWSDB.Models\\NWSDB.Models.csproj",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\NWSDB.Models.csproj",
+              "RelativeToolTip": "NWSDB.Models\\NWSDB.Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-19T06:20:47.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CustomerDashboardForm.resx",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.resx",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\CustomerDashboardForm.resx",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.resx",
+              "RelativeToolTip": "NWSDB.Desktop\\CustomerDashboardForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-09-21T09:41:33.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "NWSDB.API.csproj",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\NWSDB.API.csproj",
+              "RelativeDocumentMoniker": "NWSDB.API\\NWSDB.API.csproj",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\NWSDB.API.csproj",
+              "RelativeToolTip": "NWSDB.API\\NWSDB.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-19T06:32:08.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.resx",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\LoginForm.resx",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.resx",
+              "RelativeToolTip": "NWSDB.Desktop\\LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-09-21T08:07:16.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\Program.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\Program.cs",
+              "RelativeToolTip": "NWSDB.Desktop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T07:58:09.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T06:43:11.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "CustomerProfileController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerProfileController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\CustomerProfileController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerProfileController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\CustomerProfileController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T06:29:27.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAswHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-19T09:41:42.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerProfile\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\CustomerProfile\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerProfile\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\CustomerProfile\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T06:31:13.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:35:37.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerUsage\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\CustomerUsage\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerUsage\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\CustomerUsage\\Index.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAGIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T06:20:46.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CustomerUsageController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerUsageController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\CustomerUsageController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerUsageController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\CustomerUsageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T06:17:25.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerPayments\\History.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\CustomerPayments\\History.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerPayments\\History.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\CustomerPayments\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T05:47:22.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Pay.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerPayments\\Pay.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\CustomerPayments\\Pay.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerPayments\\Pay.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\CustomerPayments\\Pay.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T05:45:43.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CustomerPaymentsController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerPaymentsController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\CustomerPaymentsController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerPaymentsController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\CustomerPaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T05:43:15.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CustomerBillsController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerBillsController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\CustomerBillsController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomerBillsController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\CustomerBillsController.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAAAMoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T05:24:07.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Program.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Program.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Program.cs",
+              "RelativeToolTip": "NWSDB.Web\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAcwCsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:22:02.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAwwGUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-19T10:30:08.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T10:27:38.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\CustomersController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\CustomersController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\CustomersController.cs",
+              "RelativeToolTip": "NWSDB.Web\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T10:24:54.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CustomerResponse.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CustomerResponse.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\CustomerResponse.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CustomerResponse.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\CustomerResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T10:19:11.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerBills\\History.cshtml",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Views\\CustomerBills\\History.cshtml",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Views\\CustomerBills\\History.cshtml",
+              "RelativeToolTip": "NWSDB.Web\\Views\\CustomerBills\\History.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAGoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-21T05:29:33.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "NWSDB.API\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAwwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:24:54.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Controllers\\AdminDashboardController.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Controllers\\AdminDashboardController.cs",
+              "RelativeToolTip": "NWSDB.Web\\Controllers\\AdminDashboardController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:55:53.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "LoginResponseViewModel.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\ViewModels\\LoginResponseViewModel.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\ViewModels\\LoginResponseViewModel.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\ViewModels\\LoginResponseViewModel.cs",
+              "RelativeToolTip": "NWSDB.Web\\ViewModels\\LoginResponseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:34:15.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "NWSDB.Web\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:33:00.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "NWSDB.Web\\appsettings.json",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\appsettings.json",
+              "RelativeToolTip": "NWSDB.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-19T09:22:17.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "NWSDB.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "NWSDB.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:18:58.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CreateUsageRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CreateUsageRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\CreateUsageRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CreateUsageRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\CreateUsageRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:02:46.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "UpdateUsageRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\UpdateUsageRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\UpdateUsageRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\UpdateUsageRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\UpdateUsageRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:03:21.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "UsageResponse.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\UsageResponse.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\UsageResponse.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\UsageResponse.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\UsageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T09:03:51.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "UpdateBillRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\UpdateBillRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\UpdateBillRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\UpdateBillRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\UpdateBillRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:59:03.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "CreateBillRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CreateBillRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\CreateBillRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CreateBillRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\CreateBillRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:58:09.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "CreatePaymentRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CreatePaymentRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\CreatePaymentRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\CreatePaymentRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\CreatePaymentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:51:28.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Seed\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "NWSDB.Data\\Seed\\DbInitializer.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Seed\\DbInitializer.cs",
+              "RelativeToolTip": "NWSDB.Data\\Seed\\DbInitializer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:27:15.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\appsettings.json",
+              "RelativeDocumentMoniker": "NWSDB.API\\appsettings.json",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\appsettings.json",
+              "RelativeToolTip": "NWSDB.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-19T06:34:19.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "NWSDB.Models\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA7wBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:43:33.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "NWSDB.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\WeatherForecast.cs",
+              "RelativeToolTip": "NWSDB.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T08:01:17.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "NWSDB.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "NWSDB.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-19T07:32:21.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "20260919071810_InitialCreate.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071810_InitialCreate.cs",
+              "RelativeDocumentMoniker": "NWSDB.Data\\Migrations\\20260919071810_InitialCreate.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071810_InitialCreate.cs",
+              "RelativeToolTip": "NWSDB.Data\\Migrations\\20260919071810_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:18:10.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "dbo.Roles.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/NWSDB_System/True/SqlTable/dbo.Roles.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/NWSDB_System/True/SqlTable/dbo.Roles.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-09-19T07:20:49.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "20260919071328_ConfigureDatabaseModel.cs",
+              "DocumentMoniker": "C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071328_ConfigureDatabaseModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071328_ConfigureDatabaseModel.cs",
+              "ToolTip": "C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071328_ConfigureDatabaseModel.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919071328_ConfigureDatabaseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:13:28.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\Entities\\Payment.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Payment.cs",
+              "RelativeToolTip": "NWSDB.Models\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:25:18.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\Entities\\Customer.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Customer.cs",
+              "RelativeToolTip": "NWSDB.Models\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:22:50.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "NwsdbDbContext.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Context\\NwsdbDbContext.cs",
+              "RelativeDocumentMoniker": "NWSDB.Data\\Context\\NwsdbDbContext.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Context\\NwsdbDbContext.cs",
+              "RelativeToolTip": "NWSDB.Data\\Context\\NwsdbDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:30:38.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20260919070802_AddDefaultRoles.cs",
+              "DocumentMoniker": "C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070802_AddDefaultRoles.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070802_AddDefaultRoles.cs",
+              "ToolTip": "C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070802_AddDefaultRoles.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070802_AddDefaultRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:08:02.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260919070148_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070148_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070148_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070148_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\THARUSHI DEWINDI\\Documents\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Migrations\\20260919070148_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T07:01:48.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Bill.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\Entities\\Bill.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Bill.cs",
+              "RelativeToolTip": "NWSDB.Models\\Entities\\Bill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:24:44.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\Entities\\User.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\User.cs",
+              "RelativeToolTip": "NWSDB.Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:22:13.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\Entities\\Role.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\Role.cs",
+              "RelativeToolTip": "NWSDB.Models\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:21:24.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "WaterUsage.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\WaterUsage.cs",
+              "RelativeDocumentMoniker": "NWSDB.Models\\Entities\\WaterUsage.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Models\\Entities\\WaterUsage.cs",
+              "RelativeToolTip": "NWSDB.Models\\Entities\\WaterUsage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:26:05.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "NwsdbDbContextFactory.cs",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Context\\NwsdbDbContextFactory.cs",
+              "RelativeDocumentMoniker": "NWSDB.Data\\Context\\NwsdbDbContextFactory.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\Context\\NwsdbDbContextFactory.cs",
+              "RelativeToolTip": "NWSDB.Data\\Context\\NwsdbDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-19T06:53:13.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "NWSDB.Services.csproj",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Services\\NWSDB.Services.csproj",
+              "RelativeDocumentMoniker": "NWSDB.Services\\NWSDB.Services.csproj",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Services\\NWSDB.Services.csproj",
+              "RelativeToolTip": "NWSDB.Services\\NWSDB.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-19T06:32:41.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "NWSDB.Data.csproj",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\NWSDB.Data.csproj",
+              "RelativeDocumentMoniker": "NWSDB.Data\\NWSDB.Data.csproj",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Data\\NWSDB.Data.csproj",
+              "RelativeToolTip": "NWSDB.Data\\NWSDB.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-19T06:27:15.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminDashboardForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminDashboardForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminDashboardForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T16:41:15.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminPaymentsForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminPaymentsForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminPaymentsForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminPaymentsForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminPaymentsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T18:36:36.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AdminUsageForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminUsageForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminUsageForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminUsageForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminUsageForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T18:04:33.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AdminBillsForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminBillsForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminBillsForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminBillsForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminBillsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T17:32:00.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminCustomersForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminCustomersForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\AdminCustomersForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\AdminCustomersForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\AdminCustomersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T16:57:39.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MakePaymentForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\MakePaymentForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\MakePaymentForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\MakePaymentForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\MakePaymentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T15:49:20.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CustomerDashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\CustomerDashboardForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\CustomerDashboardForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\CustomerDashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T09:44:25.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ProfileForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\ProfileForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\ProfileForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\ProfileForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\ProfileForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T14:05:40.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "WaterUsageForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\WaterUsageForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\WaterUsageForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\WaterUsageForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\WaterUsageForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T13:40:48.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PaymentHistoryForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\PaymentHistoryForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\PaymentHistoryForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\PaymentHistoryForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\PaymentHistoryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T13:05:08.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BillHistoryForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\BillHistoryForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\BillHistoryForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\BillHistoryForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\BillHistoryForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T10:26:18.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.cs",
+              "RelativeDocumentMoniker": "NWSDB.Desktop\\LoginForm.cs",
+              "ToolTip": "C:\\NWSDB_System\\04_SourceCode\\NWSDB_System\\NWSDB.Desktop\\LoginForm.cs [Design]",
+              "RelativeToolTip": "NWSDB.Desktop\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-21T08:09:28.318Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+﻿@model IEnumerable<NWSDB.Models.DTOs.PaymentResponse>
+
+@{
+    ViewData["Title"] = "Payments";
+}
+
+<div class="container mt-4">
+
+    <div class="mb-4">
+
+        <h2>Payment Management</h2>
+
+        <p class="text-muted">
+            View customer payment records and transaction history.
+        </p>
+
+    </div>
+
+    <form method="get"
+          asp-action="Index"
+          class="row mb-4">
+
+        <div class="col-md-4">
+
+            <label class="form-label">
+                Customer ID
+            </label>
+
+            <input type="number"
+                   name="customerId"
+                   value="@ViewBag.CustomerId"
+                   class="form-control" />
+
+        </div>
+
+        <div class="col-md-2 d-flex align-items-end">
+
+            <button type="submit"
+                    class="btn btn-primary">
+
+                Load Payments
+
+            </button>
+
+        </div>
+
+    </form>
+
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+
+            @ViewBag.Error
+
+        </div>
+    }
+
+
+    <div class="card shadow-sm">
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover">
+
+                    <thead>
+
+                        <tr>
+                            <th>Payment ID</th>
+                            <th>Customer ID</th>
+                            <th>Bill ID</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Reference</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var payment in Model)
+                            {
+                                <tr>
+
+                                    <td>
+                                        @payment.PaymentId
+                                    </td>
+
+                                    <td>
+                                        @payment.CustomerId
+                                    </td>
+
+                                    <td>
+                                        @payment.BillId
+                                    </td>
+
+                                    <td>
+                                        Rs. @payment.Amount.ToString("N2")
+                                    </td>
+
+                                    <td>
+                                        @(payment.PaymentDate.ToString("dd/MM/yyyy HH:mm"))
+                                    </td>
+
+                                    <td>
+                                        @payment.ReferenceNumber
+                                    </td>
+
+                                    <td>
+                                        @payment.Status
+                                    </td>
+
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+
+                                <td colspan="7"
+                                    class="text-center">
+
+                                    No payment records found.
+
+                                </td>
+
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

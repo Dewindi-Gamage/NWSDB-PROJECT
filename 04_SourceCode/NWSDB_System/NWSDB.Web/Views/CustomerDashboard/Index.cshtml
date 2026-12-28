@@ -1,0 +1,227 @@
+﻿@{
+    ViewData["Title"] = "Customer Dashboard";
+}
+
+<div class="dashboard-header">
+
+    <h2 class="mb-2">
+        Customer Dashboard
+    </h2>
+
+    <p class="mb-2">
+        Welcome,
+        <strong>@ViewBag.Username</strong>
+    </p>
+
+    <p class="text-muted mb-0">
+        View your bills, payments, water usage and account details.
+    </p>
+
+</div>
+
+
+<div class="row g-4">
+
+    <!-- Current Bill -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Current Bill
+                </h5>
+
+                <p class="card-text">
+                    View your latest NWSDB water bill and payment status.
+                </p>
+
+                <a asp-controller="CustomerBills"
+                   asp-action="Current"
+                   class="btn btn-primary">
+
+                    View Bill
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Make Payment -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Make Payment
+                </h5>
+
+                <p class="card-text">
+                    Pay your current water bill through the system.
+                </p>
+
+                <a asp-controller="CustomerPayments"
+                   asp-action="Pay"
+                   class="btn btn-success">
+
+                    Pay Now
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Payment History -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Payment History
+                </h5>
+
+                <p class="card-text">
+                    View your previous payment records and references.
+                </p>
+
+                <a asp-controller="CustomerPayments"
+                   asp-action="History"
+                   class="btn btn-primary">
+
+                    View History
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Water Usage -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Water Usage
+                </h5>
+
+                <p class="card-text">
+                    View your current and previous water usage records.
+                </p>
+
+                <a asp-controller="CustomerUsage"
+                   asp-action="Index"
+                   class="btn btn-primary">
+
+                    View Usage
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bill History -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Bill History
+                </h5>
+
+                <p class="card-text">
+                    View your previous NWSDB water bills.
+                </p>
+
+                <a asp-controller="CustomerBills"
+                   asp-action="History"
+                   class="btn btn-primary">
+
+                    View Bills
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- My Profile -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    My Profile
+                </h5>
+
+                <p class="card-text">
+                    View your customer account information.
+                </p>
+
+                <a asp-controller="CustomerProfile"
+                   asp-action="Index"
+                   class="btn btn-primary">
+
+                    View Profile
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Logout -->
+    <div class="col-md-4">
+
+        <div class="card dashboard-card h-100">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Logout
+                </h5>
+
+                <p class="card-text">
+                    Securely sign out from your customer account.
+                </p>
+
+                <a asp-controller="Account"
+                   asp-action="Logout"
+                   class="btn btn-danger">
+
+                    Logout
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

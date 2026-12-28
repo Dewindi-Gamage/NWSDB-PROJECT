@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "NWSDB.API\\NWSDB.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NWSDB.Desktop\\NWSDB.Desktop.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

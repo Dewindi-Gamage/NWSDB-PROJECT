@@ -1,0 +1,115 @@
+﻿@model IEnumerable<NWSDB.Models.DTOs.UsageResponse>
+
+@{
+    ViewData["Title"] = "Water Usage";
+}
+
+<div class="container mt-4">
+
+    <div class="d-flex justify-content-between
+                align-items-center mb-4">
+
+        <div>
+            <h2>Water Usage Management</h2>
+            <p class="text-muted">
+                View customer water usage records.
+            </p>
+        </div>
+
+        <a asp-controller="Usage"
+           asp-action="Create"
+           class="btn btn-success">
+            Add Usage Record
+        </a>
+
+    </div>
+
+    <form method="get"
+          asp-action="Index"
+          class="row mb-4">
+
+        <div class="col-md-4">
+
+            <label class="form-label">
+                Customer ID
+            </label>
+
+            <input type="number"
+                   name="customerId"
+                   value="@ViewBag.CustomerId"
+                   class="form-control" />
+
+        </div>
+
+        <div class="col-md-2 d-flex align-items-end">
+
+            <button type="submit"
+                    class="btn btn-primary">
+                Load Usage
+            </button>
+
+        </div>
+
+    </form>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">
+            @ViewBag.Error
+        </div>
+    }
+
+    <div class="card shadow-sm">
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover">
+
+                    <thead>
+                        <tr>
+                            <th>Usage ID</th>
+                            <th>Customer ID</th>
+                            <th>Period</th>
+                            <th>Usage Value</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.UsageId</td>
+                                    <td>@item.CustomerId</td>
+                                    <td>@item.Period</td>
+                                    <td>
+                                        @item.UsageValue.ToString("N2")
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="4"
+                                    class="text-center">
+                                    No usage records found.
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

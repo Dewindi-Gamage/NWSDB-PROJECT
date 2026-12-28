@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="NWSDB.API/NWSDB.API.csproj" />
+  <Project Path="NWSDB.Data/NWSDB.Data.csproj" />
+  <Project Path="NWSDB.Desktop/NWSDB.Desktop.csproj" Id="c598c3ad-6f87-4c03-a7b2-e6e877d254fc" />
+  <Project Path="NWSDB.Models/NWSDB.Models.csproj" />
+  <Project Path="NWSDB.Services/NWSDB.Services.csproj" />
+  <Project Path="NWSDB.Web/NWSDB.Web.csproj" />
+</Solution>

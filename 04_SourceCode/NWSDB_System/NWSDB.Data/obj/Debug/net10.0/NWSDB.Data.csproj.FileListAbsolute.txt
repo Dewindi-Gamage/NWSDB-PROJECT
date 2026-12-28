@@ -1,0 +1,34 @@
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.deps.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.runtimeconfig.json
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Models.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Models.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.csproj.AssemblyReference.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.AssemblyInfoInputs.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.AssemblyInfo.cs
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.csproj.CoreCompileInputs.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.csproj.Up2Date
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\refint\NWSDB.Data.dll
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.pdb
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.genruntimeconfig.cache
+C:\Users\THARUSHI DEWINDI\Documents\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\ref\NWSDB.Data.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.deps.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.runtimeconfig.json
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Data.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Models.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\bin\Debug\net10.0\NWSDB.Models.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.csproj.AssemblyReference.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.AssemblyInfoInputs.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.AssemblyInfo.cs
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.csproj.CoreCompileInputs.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.csproj.Up2Date
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\refint\NWSDB.Data.dll
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.pdb
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\NWSDB.Data.genruntimeconfig.cache
+C:\NWSDB_System\04_SourceCode\NWSDB_System\NWSDB.Data\obj\Debug\net10.0\ref\NWSDB.Data.dll

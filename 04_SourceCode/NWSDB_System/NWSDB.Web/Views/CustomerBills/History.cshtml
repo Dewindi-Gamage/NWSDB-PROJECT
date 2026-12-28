@@ -1,0 +1,107 @@
+﻿@model IEnumerable<NWSDB.Models.DTOs.BillResponse>
+
+@{
+    ViewData["Title"] = "Bill History";
+}
+
+<div class="container mt-4">
+
+    <div class="mb-4">
+        <h2>Bill History</h2>
+
+        <p class="text-muted">
+            View your previous NWSDB water bills.
+        </p>
+    </div>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-warning">
+            @ViewBag.Error
+        </div>
+    }
+
+    <div class="card shadow-sm">
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table class="table table-hover">
+
+                    <thead>
+                        <tr>
+                            <th>Bill ID</th>
+                            <th>Billing Period</th>
+                            <th>Amount</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model != null && Model.Any())
+                        {
+                            foreach (var bill in Model)
+                            {
+                                <tr>
+
+                                    <td>
+                                        @bill.BillId
+                                    </td>
+
+                                    <td>
+                                        @bill.BillingPeriod
+                                    </td>
+
+                                    <td>
+                                        Rs. @bill.Amount.ToString("N2")
+                                    </td>
+
+                                    <td>
+                                        @bill.DueDate.ToString("dd/MM/yyyy")
+                                    </td>
+
+                                    <td>
+                                        @bill.Status
+                                    </td>
+
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="5"
+                                    class="text-center">
+
+                                    No bill records found.
+
+                                </td>
+                            </tr>
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="mt-3">
+
+        <a asp-controller="CustomerDashboard"
+           asp-action="Index"
+           class="btn btn-secondary">
+
+            Back to Dashboard
+
+        </a>
+
+    </div>
+
+</div>
