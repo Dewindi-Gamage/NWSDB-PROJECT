@@ -1,14 +1,5 @@
-
 https://localhost:7180/swagger/index.html
 
 https://localhost:7103/Home/Privacy
 
 https://localhost:7103/Account/Login
-
-
-
-admin
-Admin123!
-
-customer001
-Test123!
